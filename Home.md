@@ -20,9 +20,14 @@ $ vagrant ssh
 # toiminnallisuuksia
 - Rajoitteiden sivutus/lataaminen
 - Ota yhteyttä contactform
-- Email-varmistus rekisteröitymiselle
-- Lost password -linkki
+- Rajoitteiden muokkaus ennen hyväksymistä
+- Vahvistusjonossa olevat rajoitteet pitäisi pystyä merkkaamaan hylätyiksi
+- Omien tietojen muokkaus
+- Rajoitteeseen tulee tallentaa muuttumattomat tekijän nimi ja kunta perseilyn estämiseksi
 
 # tekstiä
 - FB-sivu
 - Tiedotteet
+
+# muita
+- Lisenssin valinta (Affero GPLv3?)
