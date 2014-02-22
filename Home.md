@@ -30,4 +30,4 @@ $ vagrant ssh
 - Tiedotteet
 
 # muita
-- Lisenssin valinta (Affero GPLv3?)
+- ~~Lisenssin valinta (Affero GPLv3?)~~ DONE
