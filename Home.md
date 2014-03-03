@@ -22,8 +22,8 @@ $ vagrant ssh
 - Ota yhteyttä contactform
 - Rajoitteiden muokkaus ennen hyväksymistä
 - Vahvistusjonossa olevat rajoitteet pitäisi pystyä merkkaamaan hylätyiksi
-- Omien tietojen muokkaus
 - Rajoitteeseen tulee tallentaa muuttumattomat tekijän nimi ja kunta perseilyn estämiseksi
+- ~~Omien tietojen muokkaus~~ DONE
 
 # tekstiä
 - FB-sivu
