@@ -22,7 +22,7 @@ $ vagrant ssh
 - Ota yhteyttä contactform
 - Rajoitteiden muokkaus ennen hyväksymistä
 - Vahvistusjonossa olevat rajoitteet pitäisi pystyä merkkaamaan hylätyiksi
-- Rajoitteeseen tulee tallentaa muuttumattomat tekijän nimi ja kunta perseilyn estämiseksi
+- ~~Rajoitteeseen tulee tallentaa muuttumattomat tekijän nimi ja kunta perseilyn estämiseksi~~ DONE
 - ~~Omien tietojen muokkaus~~ DONE
 
 # tekstiä
