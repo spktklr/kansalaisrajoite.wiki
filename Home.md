@@ -1,6 +1,7 @@
 ### Kansalaisrajoite.fi wiki
 
 * [[Asennusohjeet palvelimelle|Asennus-tuotantoserverille]]
+* [[1. tiedote]] 
 
 # Kehittäminen
 
