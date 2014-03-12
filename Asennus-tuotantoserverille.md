@@ -79,3 +79,13 @@ nginx
             uwsgi_pass unix:/run/uwsgi/app/kansalaisrajoite/socket;
         }
     }
+
+exim4
+----------
+Koska sivuston tulee pystyä lähettämään emailia, täytyy exim4 konfiguroida uudelleen.
+
+    dpkg-reconfigure exim4-config
+
+Olennaiset asetukset:
+* Aseta tyypiksi "internet site"
+* Ellei tarkoitus ole vastaanottaa emailia, aseta daemon kuuntelemaan vain localhostia
