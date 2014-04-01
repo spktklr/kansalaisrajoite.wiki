@@ -18,6 +18,15 @@ $ vagrant ssh
 
 # TO DO
 
+# testaus
+- rekisteröityminen
+- kirjautuminen
+- uloskirjautuminen
+- rajoitteiden selaaminen
+- rajoitteen lisääminen
+- rajoitteen kannattaminen
+- rajoitteen hyväksyntä
+
 # toiminnallisuuksia
 - Rajoitteiden sivutus/lataaminen
 - ~~Ota yhteyttä contactform~~ DONE
