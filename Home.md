@@ -30,9 +30,10 @@ $ vagrant ssh
 
 # toiminnallisuuksia
 - Rajoitteiden sivutus/lataaminen
-- ~~Ota yhteyttä contactform~~ DONE
 - Rajoitteiden muokkaus ennen hyväksymistä
 - Vahvistusjonossa olevat rajoitteet pitäisi pystyä merkkaamaan hylätyiksi
+- Sähköpostinotifikaatio rajoitteen lähettäjälle kun rajoite on hyväksytty/hylätty
+- ~~Ota yhteyttä contactform~~ DONE
 - ~~Rajoitteeseen tulee tallentaa muuttumattomat tekijän nimi ja kunta perseilyn estämiseksi~~ DONE
 - ~~Omien tietojen muokkaus~~ DONE
 
