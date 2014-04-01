@@ -26,6 +26,7 @@ $ vagrant ssh
 - rajoitteen lisääminen
 - rajoitteen kannattaminen
 - rajoitteen hyväksyntä
+- fb/tw jakaminen
 
 # toiminnallisuuksia
 - Rajoitteiden sivutus/lataaminen
