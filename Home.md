@@ -46,6 +46,7 @@ $ vagrant ssh
 - ssl-certti
 - http->https pakotus
 - tuotantotietokanta
+- http headerit kuntoon: https://gist.github.com/plentz/6737338
 
 # muita
 - ~~Lisenssin valinta (Affero GPLv3?)~~ DONE
