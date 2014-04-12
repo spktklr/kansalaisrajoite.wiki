@@ -41,5 +41,11 @@ $ vagrant ssh
 - FB-sivu
 - Tiedotteet
 
+# release
+- email-redirectit
+- ssl-certti
+- http->https pakotus
+- tuotantotietokanta
+
 # muita
 - ~~Lisenssin valinta (Affero GPLv3?)~~ DONE
