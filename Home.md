@@ -18,6 +18,9 @@ $ vagrant ssh
 
 # TO DO
 
+# muuta
+- Email-laatikkoja: yllapito@kansalaisrajoite.fi, palvelu@kansalaisrajoite.fi
+
 # testaus
 - rekisteröityminen
 - kirjautuminen
