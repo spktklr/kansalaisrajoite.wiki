@@ -51,6 +51,7 @@ $ vagrant ssh
 - tuotantotietokanta
 - http headerit kuntoon: https://gist.github.com/plentz/6737338
 - automaattinen some-postaus uusista rajoitteista
+- backupit
 
 # muita
 - ~~Lisenssin valinta (Affero GPLv3?)~~ DONE
