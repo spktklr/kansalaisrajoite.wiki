@@ -45,13 +45,13 @@ $ vagrant ssh
 - Tiedotteet
 
 # release
-- email-redirectit
-- ssl-certti
-- http->https pakotus
 - tuotantotietokanta
-- http headerit kuntoon: https://gist.github.com/plentz/6737338
 - automaattinen some-postaus uusista rajoitteista
 - backupit
+- ~~email-redirectit~~ DONE
+- ~~ssl-certti~~ DONE
+- ~~http->https pakotus~~ DONE
+- ~~http headerit kuntoon: https://gist.github.com/plentz/6737338~~ DONE
 
 # muita
 - ~~Lisenssin valinta (Affero GPLv3?)~~ DONE
