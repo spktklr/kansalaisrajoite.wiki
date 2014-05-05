@@ -65,19 +65,40 @@ nginx
 ----------
 
     # cat nginx/sites-enabled/kansalaisrajoite 
+    server_tokens off;
+    add_header X-Frame-Options SAMEORIGIN;
+    add_header X-Content-Type-Options nosniff;
+    add_header X-XSS-Protection "1; mode=block";
+
     server {
-        listen 80;
-        server_name kansalaisrajoite.fi;
-        root /home/bottle/kansalaisrajoite/static;
-    
-        location / {
-            try_files $uri @uwsgi;
-        }
-    
-        location @uwsgi {
-            include uwsgi_params;
-            uwsgi_pass unix:/run/uwsgi/app/kansalaisrajoite/socket;
-        }
+            listen 443 ssl default deferred;
+            server_name kansalaisrajoite.fi www.kansalaisrajoite.fi;
+
+            ssl_certificate /etc/nginx/certs/ssl.crt;
+            ssl_certificate_key /etc/nginx/certs/key.pem;
+
+            ssl_session_cache shared:SSL:50m;
+            ssl_session_timeout 5m;
+            ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+
+            add_header Strict-Transport-Security "max-age=31536000; includeSubdomains;";
+
+            root /home/bottle/kansalaisrajoite/static;
+
+            location / {
+                    try_files $uri $uri/index.html @uwsgi;
+            }
+
+            location @uwsgi {
+                    include uwsgi_params;
+                    uwsgi_pass unix:/run/uwsgi/app/kansalaisrajoite/socket;
+            }
+    }
+
+    server {
+            listen 80;
+            server_name kansalaisrajoite.fi www.kansalaisrajoite.fi;
+            rewrite ^ https://$host$request_uri permanent;
     }
 
 exim4
