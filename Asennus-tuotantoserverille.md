@@ -59,22 +59,7 @@ SEO-proxyn asennus
     sudo -u bottle bash
 
     # kloonataan seo-proxy kotihakemistoon
-    git clone https://github.com/svetlyak40wt/escaped-fragment-proxy.git
-
-    # korjataan bugi phantomjs:n polussa
-    diff --git a/app.py b/app.py
-    index 5380ab8..ebe9cbd 100755
-    --- a/app.py
-    +++ b/app.py
-    @@ -22,7 +22,7 @@ def serve():
-         if fragment:
-             new_url += '#!' + fragment[0]
-     
-    -    command = 'node_modules/.bin/phantomjs --load-images=false driver.js "' + new_url + '"'
-    +    command = '/usr/lib/node_modules/phantomjs/lib/phantom/bin/phantomjs --load-images=false driver.js     "' + new_url + '"'
-         result = envoy.run(command, timeout=5)
-     
-         if result.status_code == 0:
+    git clone https://github.com/carbn/escaped-fragment-proxy
 
 
 Palvelinten konfigurointi
