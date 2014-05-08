@@ -43,6 +43,40 @@ Sivuston asennus
     pip install -r kansalaisrajoite/python/requirements.txt
 
 
+SEO-proxyn asennus
+----------
+
+    # asennetaan node
+    sudo aptitude install node node-legacy
+
+    # asennetaan npm
+    curl https://www.npmjs.org/install.sh | sudo sh
+
+    # asennetaan phantomjs
+    sudo npm install -g phantomjs
+
+    # vaihdetaan bottle-käyttäjäksi
+    sudo -u bottle bash
+
+    # kloonataan seo-proxy kotihakemistoon
+    git clone https://github.com/svetlyak40wt/escaped-fragment-proxy.git
+
+    # korjataan bugi phantomjs:n polussa
+    diff --git a/app.py b/app.py
+    index 5380ab8..ebe9cbd 100755
+    --- a/app.py
+    +++ b/app.py
+    @@ -22,7 +22,7 @@ def serve():
+         if fragment:
+             new_url += '#!' + fragment[0]
+     
+    -    command = 'node_modules/.bin/phantomjs --load-images=false driver.js "' + new_url + '"'
+    +    command = '/usr/lib/node_modules/phantomjs/lib/phantom/bin/phantomjs --load-images=false driver.js     "' + new_url + '"'
+         result = envoy.run(command, timeout=5)
+     
+         if result.status_code == 0:
+
+
 Palvelinten konfigurointi
 ==========
 
@@ -57,6 +91,19 @@ uwsgi
     master = true
     plugins = python
     file = main.py
+    uid = bottle
+    gid = www-data
+
+    # cat /etc/uwsgi/apps-available/escaped-fragment-proxy.ini
+    [uwsgi]
+    socket = /run/uwsgi/app/escaped-fragment-proxy/socket
+    virtualenv = /home/bottle/python-env
+    chdir = /home/bottle/escaped-fragment-proxy
+    file = app.py
+    callable = app
+    master = false
+    processes = 1
+    enable-threads = true
     uid = bottle
     gid = www-data
 
@@ -86,6 +133,13 @@ nginx
             root /home/bottle/kansalaisrajoite/static;
 
             location / {
+                    include uwsgi_params;
+
+                    if ($args ~* _escaped_fragment_) {
+                            uwsgi_pass unix:/run/uwsgi/app/escaped-fragment-proxy/socket;
+                            break;
+                    }
+
                     try_files $uri $uri/index.html @uwsgi;
             }
 
