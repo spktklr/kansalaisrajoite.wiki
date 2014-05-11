@@ -22,14 +22,14 @@ $ vagrant ssh
 - Email-laatikkoja: yllapito@kansalaisrajoite.fi, palvelu@kansalaisrajoite.fi
 
 # testaus
-- rekisteröityminen
-- kirjautuminen
-- uloskirjautuminen
-- rajoitteiden selaaminen
-- rajoitteen lisääminen
-- rajoitteen kannattaminen
-- rajoitteen hyväksyntä
-- fb/tw jakaminen
+- ~~rekisteröityminen~~
+- ~~kirjautuminen~~
+- ~~uloskirjautuminen~~
+- ~~rajoitteiden selaaminen~~
+- ~~rajoitteen lisääminen~~
+- ~~rajoitteen kannattaminen~~
+- ~~rajoitteen hyväksyntä~~
+- ~~fb/tw jakaminen~~
 
 # toiminnallisuuksia
 - Rajoitteiden sivutus/lataaminen
