@@ -45,9 +45,9 @@ $ vagrant ssh
 - Tiedotteet
 
 # release
-- tuotantotietokanta
 - automaattinen some-postaus uusista rajoitteista
-- backupit
+- ~~tuotantotietokanta~~ DONE
+- ~~backupit~~ DONE
 - ~~email-redirectit~~ DONE
 - ~~ssl-certti~~ DONE
 - ~~http->https pakotus~~ DONE
