@@ -68,7 +68,7 @@ Palvelinten konfigurointi
 uwsgi
 ----------
 
-    # cat uwsgi/apps-enabled/kansalaisrajoite.ini 
+    # cat /etc/uwsgi/apps-enabled/kansalaisrajoite.ini 
     [uwsgi]
     socket = /run/uwsgi/app/kansalaisrajoite/socket
     virtualenv = /home/bottle/python-env
@@ -79,7 +79,7 @@ uwsgi
     uid = bottle
     gid = www-data
 
-    # cat /etc/uwsgi/apps-available/escaped-fragment-proxy.ini
+    # cat /etc/uwsgi/apps-enabled/escaped-fragment-proxy.ini
     [uwsgi]
     socket = /run/uwsgi/app/escaped-fragment-proxy/socket
     virtualenv = /home/bottle/python-env
