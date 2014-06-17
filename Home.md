@@ -41,8 +41,8 @@ $ vagrant ssh
 - ~~Omien tietojen muokkaus~~ DONE
 
 # tekstiä
-- FB-sivu
-- Tiedotteet
+- ~~FB-sivu~~
+- ~~Tiedotteet~~
 
 # release
 - automaattinen some-postaus uusista rajoitteista
