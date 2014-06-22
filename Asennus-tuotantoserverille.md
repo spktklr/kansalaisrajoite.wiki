@@ -149,3 +149,6 @@ Koska sivuston tulee pystyä lähettämään emailia, täytyy exim4 konfiguroida
 Olennaiset asetukset:
 * Aseta tyypiksi "internet site"
 * Ellei tarkoitus ole vastaanottaa emailia, aseta daemon kuuntelemaan vain localhostia
+
+Muita:
+* DKIM-conffaus: http://www.systemajik.com/blog/implementing-dkim-with-exim/
