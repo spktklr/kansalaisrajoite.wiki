@@ -50,7 +50,7 @@ SEO-proxyn asennus
     sudo aptitude install node node-legacy
 
     # asennetaan npm
-    curl https://www.npmjs.org/install.sh | sudo sh
+    curl https://www.npmjs.com/install.sh | sudo sh
 
     # asennetaan phantomjs
     sudo npm install -g phantomjs
